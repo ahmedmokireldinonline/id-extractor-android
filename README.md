@@ -14,12 +14,11 @@ Android app that collects Facebook IDs from a post: the people who commented on 
 - Shows the collected rows in the app, with the comment text and phone number where the page shows one.
 - Exports the results from the app.
 
-## Install
+## Get the app
 
-1. Open the [Releases](../../releases) page and download `ID-Extractor-1.4.1.apk`.
-2. Open the downloaded file on the phone and allow installs from this app when Android asks, then tap **Install**.
-3. Open ID Extractor and turn on its accessibility service when it asks. That opens Android's accessibility settings: find **ID Extractor** in the list and switch it on.
-4. Open Facebook, go to the post or group, and start a collection from the app.
+This page is the app's home: what it does, screenshots and release notes. There is no APK here to download.
+
+The app is licensed per device. Message me on WhatsApp (+20 101 202 5650) and I will send a licensed copy with a serial for your device.
 
 ## Updating from 1.4.0
 
@@ -28,7 +27,7 @@ The signing key changed in 1.4.1, so Android will refuse to install it over a 1.
 ## Notes
 
 - No account and no activation serial are needed. The app runs as installed.
-- APK download only. The source code is not published.
+- The source code is not published.
 - Developed by Ahmed El Sayed
 
 ## More apps
